@@ -1,0 +1,2 @@
+ALTER TABLE public.payment_orders DROP CONSTRAINT payment_orders_amount_paise_check;
+ALTER TABLE public.payment_orders ADD CONSTRAINT payment_orders_amount_paise_check CHECK (amount_paise BETWEEN 100 AND 24900);

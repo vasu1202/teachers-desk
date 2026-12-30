@@ -1,0 +1,62 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796541463121,
+      "tag": "0000_create_student_workspace_and_entitlements",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796541999131,
+      "tag": "0001_add_presentation_studio_free_uses",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796576604106,
+      "tag": "0002_expand_workspace_languages_and_external_links",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796579499424,
+      "tag": "0003_one_month_pass_expiry",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796770606160,
+      "tag": "0004_accounts_admin_tool_subscriptions",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1797337262305,
+      "tag": "0005_tool_payments_and_admin_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1797691665704,
+      "tag": "0006_allow_per_tool_order_amounts",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1797871085809,
+      "tag": "0007_private_workspace_snapshots",
+      "breakpoints": true
+    }
+  ]
+}
